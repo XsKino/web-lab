@@ -25,5 +25,3 @@ pnpm-lock.yaml
 package-lock.json
 yarn.lock
 bun.lockb
-# vercel build output
-.vercel/
